@@ -1,4 +1,3 @@
-
 # Failure Analysis Tool
 
 This application is a full-stack Excel-based failure analysis tool with:
@@ -32,35 +31,95 @@ This application is a full-stack Excel-based failure analysis tool with:
   `backend/data/common-failure-tags.json`
 - common/expected failure reference data:
   `backend/data/expected-failures.json`
+- user/session data:
+  `backend/data/users.json`
+  `backend/data/sessions.json`
 
-## Installations Required On Your System
+## Prerequisites
 
 Install these before running the application:
-- `Node.js` 18+ recommended
-- `npm` (comes with Node.js)
+- `Node.js` 18 or later
+- `npm` 9 or later
 
 Optional but useful:
 - `Git`
 - `VS Code`
 
-## Project Installation
+## Installation Steps
 
-### 1. Install frontend dependencies
+### Windows OS
 
-From the project root:
+1. Install `Node.js` LTS from the official Node.js installer.
+2. Open `Command Prompt` or `PowerShell`.
+3. Go to the project root:
+
+```powershell
+cd C:\path\to\Failure-Analysis-Tool
+```
+
+4. Install root dependencies:
+
+```powershell
+npm install
+```
+
+5. Install backend dependencies:
+
+```powershell
+cd backend
+npm install
+cd ..
+```
+
+6. Start frontend and backend together:
+
+```powershell
+npm run dev:all
+```
+
+7. Open the app in your browser:
+- Frontend: `http://localhost:5173`
+- Backend API: `http://localhost:4000`
+
+### macOS
+
+1. Install `Node.js` LTS.
+   You can use the official installer or Homebrew:
+
+```bash
+brew install node
+```
+
+2. Open `Terminal`.
+3. Go to the project root:
+
+```bash
+cd /path/to/Failure-Analysis-Tool
+```
+
+4. Install root dependencies:
 
 ```bash
 npm install
 ```
 
-### 2. Install backend dependencies
-
-From the `backend` folder:
+5. Install backend dependencies:
 
 ```bash
 cd backend
 npm install
+cd ..
 ```
+
+6. Start frontend and backend together:
+
+```bash
+npm run dev:all
+```
+
+7. Open the app in your browser:
+- Frontend: `http://localhost:5173`
+- Backend API: `http://localhost:4000`
 
 ## How To Run The Application
 
@@ -98,10 +157,18 @@ From the project root:
 npm run dev:backend
 ```
 
-or from inside `backend`:
+## Build For Production
+
+From the project root:
 
 ```bash
-npm run dev
+npm run build
+```
+
+To start only the backend server:
+
+```bash
+npm run start:backend
 ```
 
 ## Default Local URLs
@@ -127,18 +194,13 @@ The frontend proxies `/api` requests to the backend during development through [
 - `npm run start:backend`
   starts the backend server
 
-### Backend scripts
-- `npm run dev`
-  starts backend server
-- `npm run start`
-  starts backend server
-
 ## Important Runtime Notes
 
 - The backend upload limit is `10 MB` per file.
 - Uploaded sheets are parsed in memory and persisted into JSON files.
 - Duplicate sheet uploads are blocked by filename.
 - The app supports uploading `.xlsx`, `.xls`, and `.csv` files.
+- Default admin login is seeded by the backend when user data is empty.
 
 ## Folder Overview
 
@@ -166,4 +228,3 @@ npm run dev:all
 ## Production/Deployment Note
 
 Current persistence is file-based JSON storage. That is good for local usage, demos, and controlled internal environments. For multi-user or production-scale deployment, a database-backed persistence layer would be a better choice.
-  
