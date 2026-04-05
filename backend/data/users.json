@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1ba7e3ca-af36-49e7-9eb1-7e0a58e508c2",
+    "username": "admin",
+    "displayName": "Administrator",
+    "passwordHash": "51fb2195c52756140bed5099abd686bd:1d13151985848ccb69b5dafda7b604db78e4d5e3b10a4c4996492052e8aa60a747a0f0bf51d6cdddc51da86ba205ebe77d7363c2928d43e51da80f8cd03a1d37",
+    "role": "admin",
+    "createdAt": "2026-04-01",
+    "email": "admin@failureanalysis.local"
+  },
+  {
+    "id": "95b79753-7e17-43f2-b267-dab9044729b6",
+    "username": "nikhil",
+    "displayName": "Nikhil",
+    "passwordHash": "c8d2fa6049b88dfc7ff5108b62cfe523:160ed31c2e29676e3514b201129b2e61d26fcbb9190dc0fff9eec5aaa85797978b8acf3e85cea81026c1d2d6b046e0d1682766d934b0d04b59f114b0ecb5d8a2",
+    "role": "user",
+    "createdAt": "2026-04-01",
+    "email": "nikhil@failureanalysis.local"
+  },
+  {
+    "id": "2a3429c3-bde4-4922-8118-38e3fbed7021",
+    "username": "nikhil123",
+    "displayName": "Nikhil123",
+    "passwordHash": "3f964c0f073e637c82c689eded3d0db4:b3ea32f4b756275fe87ccda26914d2152044e9871009acdaa3dba6dbc8290364e55e0d106984a3e46576ae8a49c1d2b9fa971fca035d70cf9004c53e165167f6",
+    "role": "user",
+    "createdAt": "2026-04-01",
+    "email": "nikhil123@failureanalysis.local"
+  }
+]

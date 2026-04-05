@@ -1,0 +1,15 @@
+[
+  {
+    "id": "5f0c07c9-40e4-46de-a79e-b2cd71775283",
+    "errorCode": "PLATO-SEC-001",
+    "errorMessage": "User is not Authorized",
+    "releaseDetails": "14.8.1",
+    "fixRequired": "Test",
+    "impactedAreas": "Party",
+    "createdAt": "2026-04-01",
+    "duplicateJustification": "",
+    "clarificationMessage": "",
+    "createdByUserId": "1ba7e3ca-af36-49e7-9eb1-7e0a58e508c2",
+    "createdByUsername": "admin"
+  }
+]
